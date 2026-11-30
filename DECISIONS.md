@@ -97,3 +97,28 @@ Currently there is no checkout-blocking togged in Heard today, this is a setting
 - Detached items: In the designs I detached instanced of the list-row in order to edit to add buttons or text that wasn't an option prior.
 Primary Device Target: Phone at comfortable. This is due to many people ordering on the go from their phones. \
 What differs: In the phone layout it features a 1 column scroll with sticky header and footer. In the desktop version, it has 2 different columns with the right column locked showing the total and next steps. This keeps the CTA visible while scrolling on the left side. 
+
+### States List:
+Screen 1: Menu & Reorder Screen.
+- Applied: Default, Focus, Active, Loading, Disabled. Desktop Only: Hover
+- Excluded:
+- Error: Errors are addressed in the cart/screen 2 versus the main page.
+- Empty: There is no input to prompt an empty state. If an item is out of stock it would be disabled.
+
+Screen 2: Cart
+- Applied: Default, Focus, Active, Disabled, Error, Empty, Loading. Desktop only: Hover
+- Excluded: None, all of the states are relevant on this screen
+
+Screen 3: Pickup Time
+- Applied: Default, Focus, Active, Disabled, Error, Loading. Desktop Only: Hover
+- Excluded: Empty, No ability to reach this screen with zero items.
+
+String Changes/Additions:
+- Review Banner for 1 item: "1 item is sold out- swap or remove to proceed"
+- Review Banner for multiple items: " [count] items are sold out - Swap or remove to proceed"
+- Confirmation for 1 item swap: "1 item was swapped - proceed to checkout"
+- Confirmation for multiple items swapped: "[count] items were swapped - proceed to checkout"
+- Confirmation for 1 item removed: "1 item was removed - proceed to checkout"
+- Confirmation for multiple items removed: "[count] items were removed - proceed to checkout"
+- Confirmation for all items available: "[count] items total - Everything Available to checkout"
+- Empty Cart after reorder: "Your cart is empty. All items from your previous order were removed or sold out."
