@@ -199,7 +199,7 @@ Drinks:
 - Topo Chico: Mineral water, glass bottle. $3.25
 
 **Output (what the AI produced):**
-AI produced a working version of Heard Guest, up until page 2 of the cart. 
+AI produced a working version of Heard Guest, up until page 2 of the cart.
 
 **Decision:** modified
 
@@ -208,3 +208,13 @@ AI produced a working version of Heard Guest, up until page 2 of the cart.
 
 **What you changed:**
 - I clarified the difference in the screen sizes, what was considered phone sized browser and desktop sized browser. This corrected the compact versus comfortable states. 
+
+**Rail Audit 1:**
+- What's different? The list-row buttons on the main screen now have buttons included to "add the item".
+- Whose fault? It was not specified that clicking the item specifically would prompt a new pop up box with further questions regarding the item. 
+- What did you do? Deferred it. This could be a good update for a different project later on as it helps clarify to the user they are adding an item. For the time being i corrected AI to make this appear more like the Figma design and include a pop-up with more details and to add individual items there. This reduced visual clutter.
+- 
+**Rail Audit 2:**
+- What's different? The checkout screen was missing a stroke at the bottom of the item review section in the color border/focus. 
+- Whose fault? This was my fault due to not specifying to keep this accent and the color it was specifically. The AI also automatically filled in border-error over border-focus. 
+- What did you do? Asked the AI to correct the line missing and add the correct color A5300E instead of the close (but incorrect) ef4444. 
