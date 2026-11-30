@@ -122,3 +122,89 @@ String Changes/Additions:
 - Confirmation for multiple items removed: "[count] items were removed - proceed to checkout"
 - Confirmation for all items available: "[count] items total - Everything Available to checkout"
 - Empty Cart after reorder: "Your cart is empty. All items from your previous order were removed or sold out."
+
+### Entry 11/29/26
+
+**Week:** 5
+**Task:** Build — Heard Guest
+**Tool:** Claude
+
+**Prompt (what you asked):**
+Generate a single HTML file using the tokens.
+I'm building a working version of Heard Guest.
+
+SYSTEM RULES — follow these exactly:
+- Use ONLY components from rail/components/
+- Use ONLY token values from rail/tokens.css
+
+- Do not invent colors, spacing, type sizes, or components
+- Density mode: comfortable for phone, compact for desktop
+
+- Environment mode: standard
+- Minimum touch target: 44px
+
+FLOW:
+[Screen 1: Order Screen] → [Screen 2: Cart Review] → [Screen 3: Pickup Time] As seen in the Figma Screenshots
+
+Components used:
+Screen 1:
+- Rail Badge - Info status. States: Default
+- Rail Button - Secondary. States: Default, Active, Focus, Loading
+- Rail Tabs - Underline. States: Default, Active, Focus
+- Rail List Row. States: Default, Active, Focus, Disabled
+- Rail Button - Primary. States: Default, Active, Disabled, Focus, Loading
+Screen 2 with review:
+- Rail Button "Back". Style Ghost. States: Default, Active, Focus, Loading (desktop: hover)
+- Rail Badge "1 of 5". Style Default. States: Default
+- Rail Badge "review item". Style "error or success". States: Default
+- Rail List Row detached for item to review. Adding attached components "swap" rail button (Style: primary. States: default, loading, active, focus(desktop: hover)) and "remove" rail button (Style: Secondary. States: default, loading, active, focus(desktop: hover))
+-Attached Rail List Row with price, included in a frame with a rail.stepper/default (default, focus, active, disabled(desktop: hover)) and rail.button/ghost (default, focus, active(desktop: hover)) . At the bottom of the frame is a Rail.Input/default (default, focus, filled, error(desktop: hover))
+Rail.input/default (default, focus, filled, error(desktop: hover)) for promo code in a frame with a rail.button/secondary (default, focus, active, disabled, loading(desktop: hover))
+Bottom row: Rail.Badge/error or success. State: default. 
+Pickup Button: Rail.button/primary/disabled. State: Default, disabled, active, focus, loading (desktop: hover). 
+Screen 3:
+- Rail Button "Back". Style Ghost. States: Default, Active, Focus, Loading (desktop: hover)
+- Rail Badge "2 of 5". Style Default. States: Default
+- Rail Badge - Info status. States: Default
+- Rail.select/disabled (states: disabled, default, active(desktop: hover))
+- Rail.input/default. (states" Disabled, default, active, error, empty(desktop: hover))
+-Pickup Button: Rail.button/primary/default. State: Default, disabled, active, focus, loading. (desktop: hover)
+Strategy:
+User: Heard Guest web ordering, phone primary use, desktop secondary. This is for the customer ordering, or more specifically reordering their previous order. The flow is the user taps order again on the menu screen (screen 1). This loads the order into the cart (screen 2). The user goes to view order and if an item is out of stock, they have to review if they want to swap the item with another one in the menu, or remove the item. They cannot proceed due to a blocked "choose pickup time" button until the item is swapped or removed. Once the review is resolved, the user can proceed to the pickup time portion of the cart as currently (screen 3)
+
+CONTENT:
+-Restaurant: Taquería La Brasa
+-1841 Alum Rock Ave · Pickup only
+- Ready in about 20 minutes
+- Order Again: Thursday. 2x Al Pastor Taco, Baja Fish Taco, Chips & Guacamole, Horchata
+Tacos: (Served on two corn tortillas unless you say otherwise.)
+- Al Pastor Tacos: Spit-roasted marinated pork, grilled pineapple, white onion, cilantro. $4.25 each
+- Carna Asada Taco: Grilled skirt steak, white onion, cilantro, lime. $4.75 each
+- Carnitas Taco: Pork shoulder confited slow, then crisped on the plancha. $4.50 each
+- Baja Fish Taco: Beer-Battered rockfish, cabbage slaw, chipotle crema, pickled red onion. $5.25 each. Status: Sold Out
+- Nopales y Hongos Taco: Grilled cactus paddle, oyster mushrooms, queso fresco, toasted pepitas. $4
+Burritos: Bowls come in a compostable container. Burritos come wrapped in foil.
+- Slow-Braised Beef Barbacoa Burrito with Black Beans, Mexican Rice and Salsa Roja: Chuck braised overnight with guajillo and bay, wrapped in a flour tortilla. $13.50
+- Chicken Tinga Burrito: Shredded chicken in chipotle and tomato, lettuce, queso fresco. $12
+- Sweet Potato & Poblano Bowl: Roasted sweet potato, charred poblano, pepitas, salsa verde. $11.75
+Sides:
+- Chips & Guacamole: Made to order. Chips fried this morning. $7.50
+- Elote: Grilled corn, crema, cotija, chile powder, lime. $5.00
+- Frijoles Charros: Pinto beans simmered with bacon, chorizo, and jalapeño. $4.50
+- Arroz Rojo: Tomato rice with peas and carrot. $3.50
+Drinks:
+- Horchata: Rice and cinnamon, made in house every morning. $4
+- Agua de Jamaica: Hibiscus, lightly sweetened. $4
+- Mexican Coca-Cola: Glass bottle, cane sugar. $3.75
+- Topo Chico: Mineral water, glass bottle. $3.25
+
+**Output (what the AI produced):**
+AI produced a working version of Heard Guest, up until page 2 of the cart. 
+
+**Decision:** modified
+
+**Rail violation:**
+- Rail used compact density for the desktop screen, but it did not make the adjustments to having 2 columns for the desktop version, as shown in Figma. This was due to me not clarifying the difference in desktop versus phone sizing at first. 
+
+**What you changed:**
+- I clarified the difference in the screen sizes, what was considered phone sized browser and desktop sized browser. This corrected the compact versus comfortable states. 
