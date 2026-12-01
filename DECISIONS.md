@@ -218,3 +218,14 @@ AI produced a working version of Heard Guest, up until page 2 of the cart.
 - What's different? The checkout screen was missing a stroke at the bottom of the item review section in the color border/focus. 
 - Whose fault? This was my fault due to not specifying to keep this accent and the color it was specifically. The AI also automatically filled in border-error over border-focus. 
 - What did you do? Asked the AI to correct the line missing and add the correct color A5300E instead of the close (but incorrect) ef4444. 
+
+**Rail Audit 3:**
+- What's different? I ran the HTML file into the rail conformance checker and it found 40 hard coded values. 
+- Whose fault? This was my fault. I realized I did not provide Claude with the Rail.MD file for context. 
+- What did you do? I provided Claude with the rail.md file and advised it to only use the information from rail.md, the component files, and tokens.css to make sure everything was good. The checker still returned 40 hardcoded values. I reviewed the page in dev mode in chrome to check variables now conformed with rail.md.
+
+***Rail Audit 4:**
+- What's different? The rail badge on the cart screen is centered in the Claude version and centered left in my Figma version
+- Whose fault? My fault as the centered left was an clarified in the banner. 
+- What did you do? Asked claude to correct alignment format. Claude updated the file accordingly to centered-left.
+
