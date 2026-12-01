@@ -229,3 +229,8 @@ AI produced a working version of Heard Guest, up until page 2 of the cart.
 - Whose fault? My fault as the centered left was an clarified in the banner. 
 - What did you do? Asked claude to correct alignment format. Claude updated the file accordingly to centered-left.
 
+***Rail Audit 5:**
+- What's different? The background in my figma design uses surface-brand-subtle but Claude used surface-subtle instead.
+- Whose fault? Claude/Myself. Claude auto-filled but did not pay attention to the color. 
+- What did you do? Asked claude to correct the background to surface-brand-subtle.
+
