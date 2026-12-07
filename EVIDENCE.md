@@ -156,11 +156,11 @@ Users are no longer stuck checking their order to their past order to make sure 
 
 | Task | P1 (wk2) | P2 (wk2) | Wk6 first (P1) | Wk6 second (P2) | 
 | :--- | :--- | :--- | :--- | :--- | 
-| **1. Find your past order** | Y / 1s | Y / 1s | Y / 1s | Y / 1s | 
-| **2. Load meal into your cart** | Y / 10s | Y / 15s | Y / 2s | Y / 8s | 
-| **3. Make modifications to your reorder** | Y / 68s | Y / 40s | Y / 38s | Y / 44s |
-| **4. Review cart looks the same as last order** | Y / 180s Stuck: had to hit Back to discover missing Baja Fish Tacos | Y / 65s Missed missing Baja Fish Tacos until checking role card | Y /  12s | Y / 10s | 
-| **5. Go to checkout** | Y / 123s | Y / 35s | Y / 7s  | Y / 10s | 
+| **1. Find your past order** | Y / 10:20p | Y / 10:20p | Y / 1s | Y / 1s | 
+| **2. Load meal into your cart** | Y / 10:20p | Y / 10:21p | Y / 2s | Y / 8s | 
+| **3. Make modifications to your reorder** | Y / 10:21p| Y / 10:21p | Y / 38s | Y / 44s |
+| **4. Review cart looks the same as last order** | Y / 10:24p Stuck: had to hit Back to discover missing Baja Fish Tacos | Y / 10:22p Missed missing Baja Fish Tacos until checking role card | Y /  12s | Y / 10s | 
+| **5. Go to checkout** | Y / 10:26p | Y / 10:22p | Y / 7s  | Y / 10s | 
 
 ### 3. The pre-registered measure 
 
@@ -168,3 +168,13 @@ Users are no longer stuck checking their order to their past order to make sure 
 * **Week 2 Success and Failure Thresholds:** Success would be measured by no participant having to leave the cart to know an item was not added due to being removed or out of stock. Failure would be determined if any participant missed the items being removed from the cart.
 * **What happened:** In Week 2, 1 of 2 participants noticed the missing Baja Fish Tacos (and only after navigating back to the menu), while 1 of 2 missed the removal completely. In Week 6, 2 of 2 participants immediately spotted the sold-out Baja Fish Taco warning inside the cart and swapped it before advancing to checkout. 
 * **Did I hit it?** Yes, 2 of 2 participants noticed and resolved the out-of-stock item inside the cart without navigating back to the menu. 
+
+#### 4. Why this comparison is unfair to the original?
+**1. The People.** I retested using the same 2 people as week 2's test. The missing Baja Fish Tacos were already in their memory versus discovering it for the first time. 
+**2. Synthetic data.** The build features a fixed out of stock item and doesn't actually work off of a live inventory of items. Meaning this doesn't take into account an item going out of stock while in the cart before processing a payment. 
+**3. Scope.** My build only covers the 3 screens currently, order, cart and choose pickup. The live system would cover the entire checkout process and live order submission to Heard Line.
+**4. Missing business reality.** Multiple out of stock items, live inventory changes while items are in the cart, a smart system to determine the next best suggestion for the out-of-stock item review, and ingredient modifications that might be out of stock (example, the item is in stock but out of sour cream). 
+**5. Tester expectations.** Both participants were aware this is student work and made them forgiving and patient when navigating.
+**6. Moderator effect.** My 5 steps follow the path I knew I wanted my users to take and this could have gave clues to where I wanted them to go. 
+**7. Role Card Focus.** The users being focused on the role card and needing clarification from me could have skewed some of the results. For instance, P2 did not understand that Baja Fish Tacos where their go-to item and didn't know if they were allowed to swap the item in their role and asked for the clarification to proceed. 
+**8. Time-logging method difference.** In Week 2, I recorded clock timestamps, rather than seconds per task in week 6. Since the two sessions did not capture time the same way, any side-by-side comparison of speed is approximate rather than exact. This is why my results will have to be based on task completion over time to complete the task. 
