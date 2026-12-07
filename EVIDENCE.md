@@ -178,3 +178,11 @@ Users are no longer stuck checking their order to their past order to make sure 
 **6. Moderator effect.** My 5 steps follow the path I knew I wanted my users to take and this could have gave clues to where I wanted them to go. 
 **7. Role Card Focus.** The users being focused on the role card and needing clarification from me could have skewed some of the results. For instance, P2 did not understand that Baja Fish Tacos where their go-to item and didn't know if they were allowed to swap the item in their role and asked for the clarification to proceed. 
 **8. Time-logging method difference.** In Week 2, I recorded clock timestamps, rather than seconds per task in week 6. Since the two sessions did not capture time the same way, any side-by-side comparison of speed is approximate rather than exact. This is why my results will have to be based on task completion over time to complete the task. 
+**The honest question:** how much of your result do you think is the design, and how much is everything above? I think about 50% of the result is from the design itself. The blocked pick up time and red alerts advising of the item review make it impossible to miss since it is needed to move forward in the cart. However, in testing my users were aware of the missing fish taco this time from their previous test in week 2 and knew they had to modify this already. 
+
+### 5. The framing sentence
+* Directional signal from four sessions, not statistically meaningful.
+* Before this could ship, we'd need to run a live test with 200 returning guest participants measuring reorder completion rate and accuracy of items, and the result that would settle it is a drop in the statistics of dropped-off reorder carts and missing item complaints.
+
+### 6. What I'd change now:
+* These sessions showed me there are still some updates that could make the reordering process easier. This includes giving the swap option to all items in the cart to make it easier to update existing items, as 1 of 2 users stated, this can easily be replicated from the swap feature built into the "review item" section. Another update is the alert before clicking reorder that an item is out of stock, noted by 1 of 2 users. This is a good update but it can be deferred due to the "order again" updates being on hold this quarter. 
