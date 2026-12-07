@@ -69,10 +69,10 @@ States: Default, hover, focused, filled, error, success, disabled
 States Not Handled: Loading
 
 Rail Tokens:
-- Color: --surface-raised, --text-primary, --text-tertiary, --border-focus, --border-strong, --text-disabled, --surface-subtle, --border-subtle, --text-disabled, --border-error, --feedback-success, --text-error, --text-success
-- Typography: --type-label-size, --type-label-line, --type-label-weight, --type-body-size, --type-body-line, --type-body-weight, --type-caption-size, --type-caption-line, 
-- Spacing: --space-stack-sm, --space-inset-sm, --space-inset-md, 
-- Radius/Target: --radius-sm, 
+* Color: --surface-raised, --text-primary, --text-tertiary, --border-focus, --border-strong, --text-disabled, --surface-subtle, --border-subtle, --text-disabled, --border-error, --feedback-success, --text-error, --text-success
+* Typography: --type-label-size, --type-label-line, --type-label-weight, --type-body-size, --type-body-line, --type-body-weight, --type-caption-size, --type-caption-line, 
+* Spacing: --space-stack-sm, --space-inset-sm, --space-inset-md, 
+* Radius/Target: --radius-sm, 
 
 ### 5-Task Script
 1. You are eating at your favorite lunch spot and you want your go-to meal. Find your past order.
@@ -95,7 +95,7 @@ Rail Tokens:
 
 **Consent:** Yes
 **Setup:** Gave participants their role cards. \
-**Amberley H.**
+**P1**
 | Task | Completed? | Time | Stuck? | Quote |
 |---|---|---|---|---|
 | 1 | Y | 10:20p | No | |
@@ -111,7 +111,7 @@ Rail Tokens:
 #### One thing that surprised me: The frustration was more from no notification the item out of stock was missing. 
 #### How much did the role card carry? They were able to reason from it and understand what role they were taking in the situation.
 
-**Emma B.**
+**P2**
 | Task | Completed? | Time | Stuck? | Quote |
 |---|---|---|---|---|
 | 1 | Y | 10:20p | No | |
@@ -134,8 +134,37 @@ Repeat guests who are reordering their same meal are met with a modified cart wi
 Users are no longer stuck checking their order to their past order to make sure everything was added, they would be immediately aware of unavailable items or price changes. This eliminates the user from having to cross-check their past order by going back and abandoning their cart due to time constraints. 
 
 ## Pre-Registered Measures - 2026-11-09
-1: One measure: One measure that I chose is whether the participants noticed the out-of-stock item missing from their cart. \
-2: Current number: 1 of 2 participants noticed the out-of-stock Baja Tacos missing from their cart, and this was due to stumbling upon it when they went back to add another item. It was not a conscious choice. \
-3. Success and Failure Thresholds: Success would be measured by no participant having to leave the cart to know an item was not added due to being removed or out of stock. Failure would be determined if any participant missed the items being removed from the cart. \
-4. Confounds: The user in week 6 testing may notice the out-of-stock item immediately due to the earlier test and recognize this. The design in week 6 may also be too "easy" compared to a real environment with daily changes or stock updates. \
-5. Measure in production: An acknowledgment of out-of-stock/changed item alerts that is tracked would give data about how many users read or noticed the change. 
+1: **One measure:** One measure that I chose is whether the participants noticed the out-of-stock item missing from their cart. \
+2: **Current number:** 1 of 2 participants noticed the out-of-stock Baja Tacos missing from their cart, and this was due to stumbling upon it when they went back to add another item. It was not a conscious choice. \
+3. **Success and Failure Thresholds:** Success would be measured by no participant having to leave the cart to know an item was not added due to being removed or out of stock. Failure would be determined if any participant missed the items being removed from the cart. \
+4. **Confounds:** The user in week 6 testing may notice the out-of-stock item immediately due to the earlier test and recognize this. The design in week 6 may also be too "easy" compared to a real environment with daily changes or stock updates. \
+5. **Measure in production:** An acknowledgment of out-of-stock/changed item alerts that is tracked would give data about how many users read or noticed the change. 
+
+## Week 6 Comparison Report — Design Review 6A (HEARD-211)
+
+### 1. Method
+* **Script used:** identical to Week 2.
+* **Participants:** Same 2 people as week 2.
+* **Consent line read:** yes
+
+| Participant | Device | Role card | Recruited how |
+| :--- | :--- | :--- | :--- |
+| **P1** | Mobile Browswer | Same Week 2 role card | Returned from Week 2 session |
+| **P2** | Mobile Browser | Same Week 2 role card | Returned from Week 2 session |
+
+### 2. Raw results 
+
+| Task | P1 (wk2) | P2 (wk2) | Wk6 first (P1) | Wk6 second (P2) | 
+| :--- | :--- | :--- | :--- | :--- | 
+| **1. Find your past order** | Y / 1s | Y / 1s | Y / 1s | Y / 1s | 
+| **2. Load meal into your cart** | Y / 10s | Y / 15s | Y / 2s | Y / 8s | 
+| **3. Make modifications to your reorder** | Y / 68s | Y / 40s | Y / 38s | Y / 44s |
+| **4. Review cart looks the same as last order** | Y / 180s Stuck: had to hit Back to discover missing Baja Fish Tacos | Y / 65s Missed missing Baja Fish Tacos until checking role card | Y /  12s | Y / 10s | 
+| **5. Go to checkout** | Y / 123s | Y / 35s | Y / 7s  | Y / 10s | 
+
+### 3. The pre-registered measure 
+
+* **Week 2 One measure:** One measure that I chose is whether the participants noticed the out-of-stock item missing from their cart. 
+* **Week 2 Success and Failure Thresholds:** Success would be measured by no participant having to leave the cart to know an item was not added due to being removed or out of stock. Failure would be determined if any participant missed the items being removed from the cart.
+* **What happened:** In Week 2, 1 of 2 participants noticed the missing Baja Fish Tacos (and only after navigating back to the menu), while 1 of 2 missed the removal completely. In Week 6, 2 of 2 participants immediately spotted the sold-out Baja Fish Taco warning inside the cart and swapped it before advancing to checkout. 
+* **Did I hit it?** Yes, 2 of 2 participants noticed and resolved the out-of-stock item inside the cart without navigating back to the menu. 
