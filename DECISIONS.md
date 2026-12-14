@@ -234,7 +234,11 @@ AI produced a working version of Heard Guest, up until page 2 of the cart.
 - Whose fault? Claude/Myself. Claude auto-filled but did not pay attention to the color. 
 - What did you do? Asked claude to correct the background to surface-brand-subtle.
 
-## Session Feedback Change #1
+### One-Shot vs. Piecework:
+One shot worked best at first to set up the initial build of the single file prototype. This helped to get the basis of everything set up as a launch point. Then switching to piecework to made edits, such as the left-aligned badges or background color correction. This kept it so once the behaviors were correct, the piecework did not change those overall behaviors. 
+
+
+## Week 6 Session Feedback Change #1
 1. **The finding:** The ability to swap items that need review (either out of stock or removed), directly in the cart does not apply to the existing items in the cart. Causing users to have to leave the cart and go back to the menu to swap available items. This was a pain point during the week 6 user testing by 1 of 2 participants.
 2. **What I changed:** Adding a button for "Swap" to every item in the cart grants the ability to swap out items directly in the cart. This button next to the remove button on each item keeps up the visual consistency of the out-of-stock review items. This keeps components already created.
 3. **Addressing finding:** This change addresses the finding directly by adding the ability to swap items directly in the cart. Making it even easier to continue with the re-order quickly.
@@ -254,4 +258,4 @@ In my week 6 session, my participants provided me with 3 items of feedback, only
 4. **Total with tax:** "The total is including taxes and fees in the summary at the bottom of the screen. "
 5. **Alignment:** "Left-align labels and badges (such as the review badge) with their surrounding elements instead of centering them. Each item total would be aligned to the right of the list row"
 
-**Test Re-Run Results:** I added all 5 gap's sentences due to already having all 5 completed. The results did provide closer results than the original run. One notable correction still needed is the color, Claude filled in a gap with the color as the error badge had black text on a dark red button and this caused it to fail the contrast checker due to not being clear it should have been a lighter color.
+**Test Re-Run Results:** I added all 5 stranger gap corrections. The results did provide closer results than the original run. One notable correction still needed is the color, Claude filled in a gap with the color as the error badge had black text on a dark red button and this caused it to fail the contrast checker due to not being clear it should have been a lighter color.
