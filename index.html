@@ -2889,7 +2889,7 @@ const head=(step,title,of,back)=>`<header class="guest-hdr">${btn('<span class="
 const spin=(k,ms,fn)=>{S.loading[k]=1;render();setTimeout(()=>{delete S.loading[k];fn();render()},ms)};
 
 const catOf=id=>Object.keys(MENU).find(k=>MENU[k].items.some(i=>i[0]==id));
-const picker=c=>`<div class="rail-list-row__secondary">Choose a replacement</div><div role="listbox" aria-label="Replacement for ${ITEMS[c.id].name}">${MENU[catOf(c.id)].items.filter(i=>!i[4]&&i[0]!=c.id).map(i=>`<div class="rail-list-row" role="option" tabindex="0" data-act="swap" data-id="${i[0]}"><div class="rail-list-row__content"><span class="rail-list-row__primary">${i[1]}</span></div><div class="rail-list-row__trailing type-mono">${m(i[3])}</div></div>`).join('')}</div>`;
+const picker=c=>`<div class="rail-list-row__secondary">Choose a replacement</div>${(c.note||'').trim()?'<span class="type-caption guest-muted" role="note">Swapping replaces this item and clears any special instructions entered for it.</span>':''}<div role="listbox" aria-label="Replacement for ${ITEMS[c.id].name}">${MENU[catOf(c.id)].items.filter(i=>!i[4]&&i[0]!=c.id).map(i=>`<div class="rail-list-row" role="option" tabindex="0" data-act="swap" data-id="${i[0]}"><div class="rail-list-row__content"><span class="rail-list-row__primary">${i[1]}</span></div><div class="rail-list-row__trailing type-mono">${m(i[3])}</div></div>`).join('')}</div>`;
 function s1(){const cat=MENU[S.tab],r=rev(),n=count();
 return `<header class="guest-hdr"><div class="guest-hdr__title"><span class="type-caption guest-muted">Pickup</span><span class="type-heading">Taquería La Brasa</span></div></header>
 <div class="guest-body"><main class="guest-main"><div class="guest-stack"><h1 class="type-display guest-reset">Menu</h1><span class="type-caption guest-muted">1841 Alum Rock Ave · Pickup only</span></div>
@@ -2902,7 +2902,7 @@ return `<header class="guest-hdr"><div class="guest-hdr__title"><span class="typ
 
 function s2(){const r=rev(),ok=r==0&&count()>0;
 const rv=S.cart.filter(c=>ITEMS[c.id].oos),good=S.cart.filter(c=>!ITEMS[c.id].oos);
-const status=r?badge('<span class="rail-badge rail-badge--status rail-badge--error"></span>'+r+' item to review before proceeding','error','guest-status'):S.swapped?badge('<span class="rail-badge rail-badge--status rail-badge--success"></span>'+S.swapped+' item swapped','success','guest-status'):badge('Everything available','success','guest-status');
+const status=r?badge('<span class="rail-badge rail-badge--status rail-badge--error"></span>'+r+(r===1?' item':' items')+' to review before proceeding','error','guest-status'):badge('<span class="rail-badge rail-badge--status rail-badge--success"></span>Everything available – Proceed with checkout','success','guest-status');
 return head(1,'Your Order',1)+`<div class="guest-body"><main class="guest-main"><div class="guest-stack"><h1 class="type-display guest-reset">Your Order</h1><span class="type-caption guest-muted">${count()} items total${r?' · '+r+' to review':''}</span></div>${status}
 ${rv.map(c=>{const it=ITEMS[c.id];return `<div class="rail-card guest-card--review"><div class="rail-card__body"><div class="guest-bar"><div class="guest-stack guest-grow"><span class="type-label">${it.name}</span><span class="type-caption guest-err">Out of stock</span></div>${btn('Swap','primary','swapopen','',c.id)}${btn('Remove','secondary','remove','',c.id)}</div>
 ${S.swapping==c.id?picker(c):''}</div></div>`}).join('')}
