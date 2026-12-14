@@ -182,7 +182,7 @@ Users are no longer stuck checking their order to their past order to make sure 
 
 ### 5. The framing sentence
 * Directional signal from four sessions, not statistically meaningful.
-* Before this could ship, we'd need to run a live test with 200 returning guest participants measuring reorder completion rate and accuracy of items, and the result that would settle it is a drop in the statistics of dropped-off reorder carts and missing item complaints.
+* Before this could ship, we'd need to run a live test with 200 returning guest participants measuring reorder completion rate and accuracy of items, and the result that would settle it is a decrease in the reporting of abandoned reorder carts and missing item complaints from users that did not end up adding the item to their cart.
 
 ### 6. What I'd change now:
 * These sessions showed me there are still some updates that could make the reordering process easier. This includes giving the swap option to all items in the cart to make it easier to update existing items, as 1 of 2 users stated, this can easily be replicated from the swap feature built into the "review item" section. Another update is the alert before clicking reorder that an item is out of stock, noted by 1 of 2 users. This is a good update but it can be deferred due to the "order again" updates being on hold this quarter. 
